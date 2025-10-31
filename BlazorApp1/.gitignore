@@ -1,0 +1,20 @@
+﻿# Tệp và thư mục do Visual Studio và .NET tạo ra
+## Tệp do người dùng cụ thể
+*.user
+*.userosscache
+*.suo
+
+## Thư mục kết quả Build (Build results)
+[Bb]in/
+[Oo]bj/
+
+## Thư mục publish
+[Rr]elease/
+[Dd]ebug/
+publish/
+
+## Thư mục cache và log của .NET
+.vs/
+.vscode/
+*.log
+*.sqlite
